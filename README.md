@@ -7,6 +7,11 @@
 
 > **Portfolio Note:** This repository is an anonymized **engineering case study** paired with a **clean-room Python reference implementation** (with synthetic data and automated tests). It distills the architecture, workflow engine, and reliability lessons from a production enterprise Work Instruction Change Control Board (CCB) desktop application (~37K LOC across C# / .NET Framework, WPF, SQL Server, SharePoint, and Excel Interop). No proprietary employer code, credentials, or internal data are included.
 
+## Ownership & Scope
+
+- **End-to-End Ownership:** Solely designed, implemented, and maintained the production desktop application (~37K LOC across C# / .NET Framework, WPF, SQL Server, SharePoint, and Excel Interop) from initial architecture through multi-release production operation (v2.4.6).
+- **Full-Stack Desktop & Data Engineering:** Built all four layers (WPF UI, testable View Logic, Service/Cache/RBAC layer, and SQL/SharePoint/Excel repositories), bilingual English/Korean localization, automated role-based email notifications, and stage-duration audit reporting.
+
 ## Problem & Production Context
 
 In high-precision manufacturing environments, every modification to a work instruction, assembly procedure, or standard operating document requires auditable multi-stage sign-off across Technical Writers, Process Engineers, Quality Assurance (QA), and Production Supervisors. Informal email chains and spreadsheets created three recurring bottlenecks:
