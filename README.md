@@ -7,8 +7,6 @@
 
 [docs/ChangeFlowCCB.webp]
 
-*Conceptual UI mockup illustrating the change-control queue, EN/KO toggle, KPI summary, and multi-stage approval stepper.*
-
 > **Portfolio Note:** This repository is an anonymized **engineering case study** paired with a **clean-room Python reference implementation** (with synthetic data and automated tests). It distills the architecture, workflow engine, and reliability lessons from a production enterprise Work Instruction Change Control Board (CCB) desktop application (~37K LOC across C# / .NET Framework, WPF, SQL Server, SharePoint, and Excel Interop). No proprietary employer code, credentials, or internal data are included.
 
 ## Ownership & Scope
