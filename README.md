@@ -5,6 +5,9 @@
 ![Reference](https://img.shields.io/badge/Reference%20Impl-Python%203.10%2B%20%7C%20Zero--Dep-3776AB)
 ![Production Heritage](https://img.shields.io/badge/Production%20Heritage-C%23%20%2F%20.NET%20WPF%20%2F%20SQL%20Server-512BD4)
 
+[docs/ChangeFlowCCB.webp]
+*Conceptual UI mockup illustrating the change-control queue, EN/KO toggle, KPI summary, and multi-stage approval stepper.*
+
 > **Portfolio Note:** This repository is an anonymized **engineering case study** paired with a **clean-room Python reference implementation** (with synthetic data and automated tests). It distills the architecture, workflow engine, and reliability lessons from a production enterprise Work Instruction Change Control Board (CCB) desktop application (~37K LOC across C# / .NET Framework, WPF, SQL Server, SharePoint, and Excel Interop). No proprietary employer code, credentials, or internal data are included.
 
 ## Ownership & Scope
